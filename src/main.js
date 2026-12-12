@@ -5,6 +5,7 @@ import App from './App.vue'
 import { createRouter, createWebHistory } from 'vue-router'
 import Home from "@/views/Home.vue";
 import AstolfoBotPrivacy from "@/views/AstolfoBotPrivacy.vue";
+import AstolfoBotTerms from "@/views/AstolfoBotTerms.vue";
 import ErrorComponent from "@/components/Error.vue"
 import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome';
 import {library} from "@fortawesome/fontawesome-svg-core";
@@ -14,6 +15,7 @@ import {faGithub, faXTwitter} from "@fortawesome/free-brands-svg-icons";
 const routes = [
     { path: '/', component: Home },
     { path: '/astolfobot/privacy', component: AstolfoBotPrivacy, meta: { title: 'AstolfoBot Privacy Policy — Lymdun' } },
+    { path: '/astolfobot/terms', component: AstolfoBotTerms, meta: { title: 'AstolfoBot Terms of Service — Lymdun' } },
     { path: '/about', redirect: '/' },
     { path: '/projects', redirect: '/#projects' },
     { path: '/error', component: ErrorComponent },

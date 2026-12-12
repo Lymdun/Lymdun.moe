@@ -1,6 +1,6 @@
 # lymdun.moe
 
-A personal links and projects site built with Vue 3 and Vite. The single-page layout features AstolfoBot, Fateful Bullet, and GitHub, X, and email links. AstolfoBot's privacy policy is at `/astolfobot/privacy`.
+A personal links and projects site built with Vue 3 and Vite. The single-page layout features AstolfoBot, Fateful Bullet, and GitHub, X, and email links. AstolfoBot's privacy policy and terms of service are at `/astolfobot/privacy` and `/astolfobot/terms`.
 
 The visual design draws on Arknights: Lone Trail's geometric typography, orbital schematics, cream instrument panels, and rust/mustard/mint registration marks. See [design references and implementation notes](docs/design.md).
 
