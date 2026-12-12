@@ -26,4 +26,4 @@ The palette is an authored interpretation, not a claim to use official brand val
 
 Contact and social destinations come from the existing website. Project descriptions were checked against [AstolfoBot on Top.gg](https://top.gg/fr/bot/917838231788204062) and [Fateful Bullet on Steam](https://store.steampowered.com/app/3055070/Fateful_Bullet/). The old 2025 release promise and historical bot metrics were removed.
 
-Main copy and personal links live in `src/views/Home.vue`, project content in `src/components/Projects.vue`, shared tokens in `src/assets/main.css`, and landing-page styles in `src/assets/home.css`.
+Main copy and personal links live in `src/views/Home.vue`, project content in `src/components/Projects.vue`, AstolfoBot's privacy policy (`/astolfobot/privacy`, linked from its Discord Developer Portal page) in `src/views/AstolfoBotPrivacy.vue`, shared tokens in `src/assets/main.css`, and landing-page styles in `src/assets/home.css`.
