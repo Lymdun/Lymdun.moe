@@ -4,6 +4,7 @@ import { createApp } from 'vue'
 import App from './App.vue'
 import { createRouter, createWebHistory } from 'vue-router'
 import Home from "@/views/Home.vue";
+import AstolfoBotPrivacy from "@/views/AstolfoBotPrivacy.vue";
 import ErrorComponent from "@/components/Error.vue"
 import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome';
 import {library} from "@fortawesome/fontawesome-svg-core";
@@ -12,6 +13,7 @@ import {faGithub, faXTwitter} from "@fortawesome/free-brands-svg-icons";
 
 const routes = [
     { path: '/', component: Home },
+    { path: '/astolfobot/privacy', component: AstolfoBotPrivacy, meta: { title: 'AstolfoBot Privacy Policy — Lymdun' } },
     { path: '/about', redirect: '/' },
     { path: '/projects', redirect: '/#projects' },
     { path: '/error', component: ErrorComponent },
@@ -27,6 +29,9 @@ const router = createRouter({
         return { top: 0 };
     },
 });
+
+const defaultTitle = document.title;
+router.afterEach((to) => { document.title = to.meta.title ?? defaultTitle; });
 
 library.add(faEnvelope, faGithub, faXTwitter)
 
