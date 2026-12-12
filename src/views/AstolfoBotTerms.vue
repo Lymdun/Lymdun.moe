@@ -79,7 +79,7 @@ const sections = [
       <ul>
         <li>AstolfoBot is provided as it is. We can’t promise that it will always be available or free of bugs, and we may change, pause or stop any part of it.</li>
         <li>As far as the law allows, we aren’t responsible for losses caused by using the bot or by not being able to use it.</li>
-        <li>These terms are governed by French law. Nothing in them takes away the rights that consumer law in your country gives you.</li>
+        <li>Nothing in these terms takes away the rights that consumer law in your country gives you.</li>
       </ul>
     </section>
 
