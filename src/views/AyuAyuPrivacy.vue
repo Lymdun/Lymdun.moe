@@ -79,7 +79,7 @@ const sections = [
         <li><strong>Proposals:</strong> deleted once answered, or after they expire (24 hours).</li>
         <li><strong>Action counters, <code>ship</code> results and first and last use dates:</strong> until you ask us to delete them. They are not deleted automatically at the moment.</li>
         <li><strong>Server settings and posted birthday wishes:</strong> until the server’s admins change them or ask us to delete them.</li>
-        <li><strong>Logs:</strong> deleted automatically after 90 days at most.</li>
+        <li><strong>Logs:</strong> kept in a fixed amount of space (200 MB): the oldest lines are deleted automatically as new ones are written, and all of them each time the bot is updated.</li>
       </ul>
     </section>
 
