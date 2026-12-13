@@ -57,14 +57,14 @@ const sections = [
         <li><strong>To keep the bot working:</strong> fix bugs and prevent abuse.</li>
       </ul>
       <p>We don’t sell your data or use it for advertising.</p>
-      <p>If you are in the European Union, we process your data because it is needed to provide the features you ask for, and logs and server boards based on our legitimate interest in running a working bot.</p>
+      <p>Ayuayu is run and hosted in the European Union, so the EU’s General Data Protection Regulation (GDPR) applies to the data it processes. Under the GDPR, we process your data because it is needed to provide the features you ask for, and logs and server boards based on our legitimate interest in running a working bot.</p>
     </section>
 
     <section id="share" aria-labelledby="share-title">
       <h2 id="share-title"><span class="mono">{{ number('share') }}</span> Who we share it with</h2>
       <ul>
         <li><strong>Fluxer</strong>, which carries every message the bot sends. <a href="https://fluxer.com/privacy" target="_blank" rel="noopener noreferrer">Fluxer’s own privacy policy</a> applies.</li>
-        <li><strong>PulseHeberg (SERVERD SAS)</strong>, which hosts our server.</li>
+        <li><strong>PulseHeberg (SERVERD SAS)</strong>, which hosts our server in the European Union.</li>
         <li><strong>nekos.best</strong>, where the GIFs come from. The bot only asks it for GIF links and sends it nothing about you.</li>
         <li><strong>Other users</strong>, who can see your public info as described above.</li>
       </ul>
@@ -86,7 +86,7 @@ const sections = [
     <section id="rights" aria-labelledby="rights-title">
       <h2 id="rights-title"><span class="mono">{{ number('rights') }}</span> Your rights</h2>
       <p>You can remove some data yourself: <code>a!bio remove</code> clears your bio, <code>a!birthday remove</code> forgets your birthday, and <code>a!divorce</code> ends a marriage.</p>
-      <p>You can also ask us to:</p>
+      <p>Under the GDPR, you can also ask us to:</p>
       <ul>
         <li>tell you what data we hold about you, or give you a copy of it;</li>
         <li>correct it;</li>
@@ -94,7 +94,7 @@ const sections = [
         <li>stop or limit a use of your data.</li>
       </ul>
       <p>Send your request by email. We will check that the request comes from your Fluxer account and answer within one month.</p>
-      <p>If you are in the European Union, you can also complain to your data protection authority.</p>
+      <p>You can also complain to a data protection authority in the European Union, for example the one in the country where you live.</p>
     </section>
 
     <section id="security" aria-labelledby="security-title">
