@@ -64,7 +64,7 @@ const sections = [
       <h2 id="share-title"><span class="mono">{{ number('share') }}</span> Who we share it with</h2>
       <ul>
         <li><strong>Fluxer</strong>, which carries every message the bot sends. <a href="https://fluxer.com/privacy" target="_blank" rel="noopener noreferrer">Fluxer’s own privacy policy</a> applies.</li>
-        <li><strong>PulseHeberg (SERVERD SAS)</strong>, which hosts our server in France.</li>
+        <li><strong>PulseHeberg (SERVERD SAS)</strong>, which hosts our server.</li>
         <li><strong>nekos.best</strong>, where the GIFs come from. The bot only asks it for GIF links and sends it nothing about you.</li>
         <li><strong>Other users</strong>, who can see your public info as described above.</li>
       </ul>
@@ -94,7 +94,7 @@ const sections = [
         <li>stop or limit a use of your data.</li>
       </ul>
       <p>Send your request by email. We will check that the request comes from your Fluxer account and answer within one month.</p>
-      <p>If you are in the European Union, you can also complain to your data protection authority. In France, this is the <a href="https://www.cnil.fr" target="_blank" rel="noopener noreferrer">CNIL</a>.</p>
+      <p>If you are in the European Union, you can also complain to your data protection authority.</p>
     </section>
 
     <section id="security" aria-labelledby="security-title">
