@@ -1,5 +1,6 @@
 <script setup>
 const props = defineProps({
+  product: { type: String, default: 'AstolfoBot' },
   title: { type: String, required: true },
   updated: { type: String, required: true },
   sections: { type: Array, required: true },
@@ -10,7 +11,7 @@ const number = (id) => String(props.sections.findIndex((s) => s.id === id) + 1).
 <template>
   <main id="main" class="legal page-width">
     <header class="legal-head">
-      <p class="mono legal-eyebrow"><span class="legal-mark" aria-hidden="true"></span> AstolfoBot / Legal</p>
+      <p class="mono legal-eyebrow"><span class="legal-mark" aria-hidden="true"></span> {{ product }} / Legal</p>
       <h1>{{ title }}</h1>
       <p class="mono legal-updated">Last updated: {{ updated }}</p>
     </header>
